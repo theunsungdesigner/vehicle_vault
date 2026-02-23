@@ -6,6 +6,11 @@ Built as an interview demo for Cox Automotive.
 
 ---
 
+## Screenshots of the UI
+
+<img width="1509" height="808" alt="image" src="https://github.com/user-attachments/assets/1c683411-29fb-4d1e-b4ee-137b318982e4" />
+
+
 ## Prerequisites
 
 - [Flutter SDK](https://docs.flutter.dev/get-started/install) **3.10+** (Dart ≥ 3.0)

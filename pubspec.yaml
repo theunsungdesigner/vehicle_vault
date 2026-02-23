@@ -1,0 +1,30 @@
+name: vehicle_vault
+description: >
+  VehicleVault — an automotive inventory management demo that surfaces vehicles
+  needing immediate sale using a timestamp + demo-status priority algorithm.
+  Built for Cox Automotive interview demonstration.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management — industry-standard ChangeNotifier wrapper
+  provider: ^6.1.2
+
+  # Number and date formatting (currency, mileage, lot-arrival date)
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Enforces Flutter's recommended lint rules
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
